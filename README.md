@@ -92,6 +92,9 @@ support decision-making.
       <li>Cleaned and explored booking data using NumPy and Matplotlib.</li><li>Used Random Forest for classification and K-means to group similar bookings.</li>
     </ul>
   </details>
+  <a href="https://github.com/nanaj22/hotel-booking-cancellation-analysis">
+  <img src="https://img.shields.io/badge/View_Repository_%E2%86%97-9E182B?style=for-the-badge">
+</a>
 </td>
 </tr>
 <tr>
