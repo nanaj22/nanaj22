@@ -1,18 +1,24 @@
 <div align="center">
 
-# Hi, I'm Najlaa Syafiah 🌷
+<img src="./banner.png" width="100%" alt="Najlaa Syafiah - Data Analytics and Business Intelligence"/>
 
-### Data Analytics | Business Intelligence | Business Analysis
+<br><br>
 
-Miri, Sarawak, Malaysia
+<img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=24&duration=3000&pause=1000&color=F2AFBC&center=true&vCenter=true&width=600&lines=Welcome+to+my+digital+space!;Exploring+data+and+business+insights;Based+in+Sarawak%2C+Malaysia" alt="Typing animation"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B76E89?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/najlaa-syafiah-mohamad-nazree-ba262a263)
+<br><br>
+
+<a href="https://www.linkedin.com/in/najlaa-syafiah-mohamad-nazree-ba262a263">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-9E182B?style=for-the-badge&labelColor=291218&logo=linkedin&logoColor=F9CBD6"/>
+</a>
 
 </div>
 
+<br>
+
 ---
 
-## About Me
+## 🍒 01 : About Me
 
 I'm an Information Systems graduate from Universiti Teknologi
 PETRONAS (UTP), majoring in Big Data Analytics with a minor
@@ -59,58 +65,62 @@ support decision-making.
 ![ETL](https://img.shields.io/badge/ETL-B76E89?style=for-the-badge)
 
 ---
+## 🍒 Featured Projects
 
-## Featured Projects
-
-### 01. MLNG-MCAP — Maintenance Cost Analytics
-
-Developed an agentic AI-driven prototype to automate
-module-level maintenance cost analysis across nine LNG
-production modules using synthetic datasets.
-
-- Multi-source data integration
-- Automated data validation
-- Maintenance cost calculation
-- Deviation detection and analytical reporting
-
-**Technologies:** Python, Streamlit, Pandas
-
-### 02. Hotel Booking Cancellation Analysis
-
-Collaborated on a data mining project involving 119,390
-hotel booking records to investigate cancellation patterns
-and customer behaviour.
-
-- Data cleaning and preprocessing
-- Exploratory data analysis
-- Random Forest classification
-- K-Means clustering
-
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Scikit-learn
-
-### 03. Business Intelligence Dashboards
-
-Developed interactive dashboards during my internship
-to support financial analysis and business performance
-monitoring.
-
-- Data transformation and integration
-- Financial forecasting
-- Performance monitoring
-- Interactive data visualisation
-
-**Technologies:** Power BI, Power Query, DAX, Excel
-
-### 04. Relational Database Management System
-
-Designed a relational database for a virtual pet simulation
-system to manage user profiles, pet attributes and activities.
-
-- Entity Relationship Diagrams
-- Relational database design
-- SQL queries and data management
-
-**Technologies:** Oracle SQL
+<table>
+<tr>
+<td width="50%" valign="top">
+  <img src="./cherry-0.png" width="100%" alt="">
+  <h3>01 : Cost Analytics Prototype</h3>
+  <p>Built a prototype to automate cost analysis and flag unusual changes using synthetic data.</p>
+  <p><code>Python</code> <code>Streamlit</code> <code>Pandas</code></p>
+  <details>
+    <summary>Project details</summary>
+    <ul>
+      <li>Combined and validated data from multiple sources.</li><li>Automated calculations and highlighted deviations for review.</li>
+    </ul>
+  </details>
+</td>
+<td width="50%" valign="top">
+  <img src="./cherry-1.png" width="100%" alt="">
+  <h3>02 : Hotel Booking Cancellations</h3>
+  <p>Worked with a team to analyse 119,390 hotel bookings and explore why guests cancel.</p>
+  <p><code>Python</code> <code>Pandas</code> <code>scikit-learn</code></p>
+  <details>
+    <summary>Project details</summary>
+    <ul>
+      <li>Cleaned and explored booking data using NumPy and Matplotlib.</li><li>Used Random Forest for classification and K-means to group similar bookings.</li>
+    </ul>
+  </details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <img src="./cherry-2.png" width="100%" alt="">
+  <h3>03 : Business Intelligence Dashboards</h3>
+  <p>Built interactive dashboards during my internship to track financial and business performance.</p>
+  <p><code>Power BI</code> <code>Power Query</code> <code>DAX</code> <code>Excel</code></p>
+  <details>
+    <summary>Project details</summary>
+    <ul>
+      <li>Combined and transformed data for reporting.</li><li>Created interactive views to support financial forecasting and performance monitoring.</li>
+    </ul>
+  </details>
+</td>
+<td width="50%" valign="top">
+  <img src="./cherry-3.png" width="100%" alt="">
+  <h3>04 : Virtual Pet Database</h3>
+  <p>Designed a relational database to track players, their virtual pets and in-game activities.</p>
+  <p><code>Oracle SQL</code></p>
+  <details>
+    <summary>Project details</summary>
+    <ul>
+      <li>Mapped relationships between players, pets and activities in an entity–relationship diagram.</li><li>Wrote SQL queries to manage and retrieve records.</li>
+    </ul>
+  </details>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -125,12 +135,10 @@ system to manage user profiles, pet attributes and activities.
 
 ## Areas of Interest
 
-- Business Intelligence
-- Data Analytics
-- Business Process Automation
-- Financial Analytics
-- Digital Transformation
-- Data Visualisation
+<p align="center">
+  <img src="./pink-6.svg" width="100%"
+  alt="Business Intelligence, Data Analytics, Business Process Automation, Financial Analytics, Digital Transformation, Data Visualisation">
+</p>
 
 ---
 
