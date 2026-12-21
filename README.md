@@ -90,13 +90,14 @@ and customer behaviour.
 
 ### 03. Business Intelligence Dashboards
 
-Developed interactive dashboards during my internship to
-support financial reporting and operational performance analysis.
+Developed interactive dashboards during my internship
+to support financial analysis and business performance
+monitoring.
 
-- Project economics forecasting
-- Tax sensitivity analysis
-- Cost efficiency monitoring
-- KPI visualisation
+- Data transformation and integration
+- Financial forecasting
+- Performance monitoring
+- Interactive data visualisation
 
 **Technologies:** Power BI, Power Query, DAX, Excel
 
