@@ -121,6 +121,10 @@ support decision-making.
       <li>Mapped relationships between players, pets and activities in an entity–relationship diagram.</li><li>Wrote SQL queries to manage and retrieve records.</li>
     </ul>
   </details>
+  <br>
+<a href="https://github.com/nanaj22/virtual-pet-database">
+  <img src="https://img.shields.io/badge/View_Repository_%E2%86%97-9E182B?style=for-the-badge">
+</a>
 </td>
 </tr>
 </table>
