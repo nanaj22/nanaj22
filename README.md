@@ -71,15 +71,29 @@ support decision-making.
 <tr>
 <td width="50%" valign="top">
   <img src="./cherry-0.png" width="100%" alt="">
-  <h3>01 : Cost Analytics Prototype</h3>
-  <p>Built a prototype to automate cost analysis and flag unusual changes using synthetic data.</p>
-  <p><code>Python</code> <code>Streamlit</code> <code>Pandas</code></p>
+  <h3>01 : Financial Budget vs Actual Analysis</h3>
+
+  <p>Planned Excel dashboard for analysing financial performance,
+  budget utilisation and expenditure variances using synthetic data.</p>
+
+  <p>
+    <code>Excel</code>
+    <code>Power Query</code>
+    <code>PivotTables</code>
+  </p>
+
   <details>
     <summary>Project details</summary>
     <ul>
-      <li>Combined and validated data from multiple sources.</li><li>Automated calculations and highlighted deviations for review.</li>
+      <li>Budget vs actual variance analysis</li>
+      <li>Revenue and expenditure monitoring</li>
+      <li>Financial KPI calculations</li>
+      <li>Interactive Excel dashboard</li>
     </ul>
   </details>
+
+  <br>
+  <i>Planned</i>
 </td>
 <td width="50%" valign="top">
   <img src="./cherry-1.png" width="100%" alt="">
@@ -100,15 +114,30 @@ support decision-making.
 <tr>
 <td width="50%" valign="top">
   <img src="./cherry-2.png" width="100%" alt="">
-  <h3>03 : Business Intelligence Dashboards</h3>
-  <p>Built interactive dashboards during my internship to track financial and business performance.</p>
-  <p><code>Power BI</code> <code>Power Query</code> <code>DAX</code> <code>Excel</code></p>
+  <h3>03 : Global Sales Performance Dashboard</h3>
+
+  <p>Rebuilding an interactive Power BI dashboard to analyse
+  sales trends and brand performance across three international markets.</p>
+
+  <p>
+    <code>Power BI</code>
+    <code>Power Query</code>
+    <code>DAX</code>
+    <code>Excel</code>
+  </p>
+
   <details>
     <summary>Project details</summary>
     <ul>
-      <li>Combined and transformed data for reporting.</li><li>Created interactive views to support financial forecasting and performance monitoring.</li>
+      <li>Data cleaning and transformation</li>
+      <li>Regional and brand performance analysis</li>
+      <li>Year-on-year sales comparisons</li>
+      <li>Interactive dashboard development</li>
     </ul>
   </details>
+
+  <br>
+  <i>In Progress</i>
 </td>
 <td width="50%" valign="top">
   <img src="./cherry-3.png" width="100%" alt="">
